@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Nykaa Suite">
+
+    <test name="Nykaa Automation Test">
+
+        <classes>
+
+            <class name="testspkg.SearchTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
